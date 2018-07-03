@@ -8,6 +8,8 @@ Imagine a circular prison where the prisoners are observed by a single watchman.
 # Glass Panopticon 
 There exists an upper limit on the number of prisoners that the watchman can effectively observe. For example, a watchman using this method might be able to effectively observe 50 prisoners, but maybe not 500 prisoners. If the inmates know that there is a very low probability that they will be discovered and punished, then the effect of the circular prison is significantly reduced.
 
+To solve this we will add an additional mechanism to our circular prison. We will add glass walls between each prison cell, which allows the prisoners to observe their neighbors. If prisoner's neighbor is misbehaving, then it is responsibility of that prisoner to report that neighbor to the watchman. If the prisoner's neighbor is discovered by the watchman to be misbehaving, then both then the misbehaving prisoner and his neighbors (who should have reported him/her) are punished. 
+
 # Citations
 [1] https://en.wikipedia.org/wiki/Panopticon
 
